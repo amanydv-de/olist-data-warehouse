@@ -8,6 +8,8 @@ Script Purpose:
       Run this script to re-define the DDL structure of 'bronze' Tables
 ===============================================================================
 */
+USE olistDataWarehouse;
+GO
 
 DROP TABLE IF EXISTS bronze.customers;
 CREATE TABLE bronze.customers (
