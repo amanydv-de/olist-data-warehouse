@@ -20,6 +20,9 @@ Note:
     Change them to the folder where you saved the datasets.
 ===============================================================================
 */
+USE olistDataWarehouse;
+GO
+	
 create or alter procedure bronze.load_bronze as
 begin
     declare  @batch_start_time datetime, @batch_end_time datetime;
